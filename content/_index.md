@@ -17,11 +17,6 @@ icon = "github.svg"
 name = "LinkedIn"
 url = "https://www.linkedin.com/in/coltoneakins/"
 icon = "linkedin.svg"
-
-[[extra.socials]]
-name = "StackOverflow"
-url = "https://stackoverflow.com/users/9347694/coltoneakins"
-icon = "stackoverflow.svg"
 +++
 
 ####  Nice to meet you. 👋
