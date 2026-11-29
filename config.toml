@@ -16,10 +16,37 @@ default_language = "en"
 # taxonomies used for blog posts and projects
 taxonomies = [{name = "tags", feed = true}]
 
-[markdown]
-# Whether to do syntax highlighting
-# Theme can be customised by setting the `highlight_theme` variable to a theme supported by Zola
-highlight_code = true
+# Syntax highlighting configuration (optional)
+[markdown.highlighting]
+# When set to "true", missing highlight languages are treated as errors. Defaults to false but recommended to set to true.
+error_on_missing_language = false
+
+# Whether to use inline hex colours (`inline`) or CSS classes (`class`)
+style = "class"
+
+# Selecting a theme is always required: you have a choice between single (1) or dual themes (2).
+# Only outputting CSS classes like before 0.22 is not possible anymore.
+# 1. If you use a single theme, put its name here. See the syntax highlighting page for the possible choices.
+theme = "dracula"
+
+# 2. If you want light/dark themes, use the 2 fields below instead. See the syntax highlighting page for the possible choices.
+#light_theme = ""
+#dark_theme = ""
+
+# A list of files for additional JSON TextMate grammars
+extra_grammars = []
+
+# A list of files for additional JSON TextMate themes
+# Get themes from https://textmate-grammars-themes.netlify.app/
+extra_themes = []
+
+# Where to insert the data attributes for codeblocks. Default to on the <code> element.
+# Other options are: "pre", "both" and "none"
+data_attr_position = "code"
+
+# Whether the generated CSS should set color-scheme when using a dual theme
+# Defaults to `true`
+add_color_scheme = true
 
 [extra]
 # Put all your custom variables here
@@ -37,11 +64,18 @@ menu = [
 favicon = "/favicon.png"
 favicon_emoji = "👨‍💻"
 
-[extra.hyvortalk]
+[extra.giscus]
 enabled_for_all_posts = true
 automatic_loading = true
-website_id = "11330"
-page_id_is_slug = true
-lang = ""
-page_author = "coltoneakins@gmail.com"  # Email (or base64 encoded email) of the author of the page
+repo = "coltoneakins/heycolton"
+repo_id = "R_kgDOMB3JIg"
+category = "General"
+category_id = "DIC_kwDOMB3JIs4DMQ38"
+mapping = "pathname"
+strict_title_matching = 0
+enable_reactions = 1
+comment_box_above_comments = true
+light_theme = "light"
+dark_theme = "dark"
+lang = "en"
 lazy_loading = true

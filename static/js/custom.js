@@ -1,11 +1,13 @@
 // Check local storage for the theme and set icon class
-var theme = localStorage.getItem("theme");
-if (theme == "dark") {
-    var socialIcons = document.getElementById("home-banner-social");
-    if (socialIcons) {
-        socialIcons.classList.add("social-icons-dark");
+window.addEventListener("load", function() {
+    var theme = localStorage.getItem("theme");
+    if (theme == "dark") {
+        var socialIcons = document.getElementById("home-banner-social");
+        if (socialIcons) {
+            socialIcons.classList.add("social-icons-dark");
+        }
     }
-}
+});
 
 // Make a watcher for the themeChangeed event
 window.addEventListener("themeChanged", function (e) {

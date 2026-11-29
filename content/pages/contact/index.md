@@ -10,4 +10,4 @@ Questions or opportunities? Please feel free to reach out to me using the form b
 
 This form just emails me. Your email is not shared nor solicited.
 
-{{ form() }}
+{{< form />}}

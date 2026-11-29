@@ -1,4 +1,5 @@
-<div id="contact-form-wrapper"> 
+{% component form() %}
+<div id="contact-form-wrapper">
     <form name="contact" method="POST" data-netlify="true">
         <div>
             <label>Name</label>
@@ -17,3 +18,4 @@
         </div>
     </form>
 </div>
+{% endcomponent form %}

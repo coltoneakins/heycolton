@@ -1,0 +1,8 @@
+{%- if config.extra.scripts -%}
+    {%- for script in config.extra.scripts %}
+        {%- if "js/" not in script -%}
+            {%- set script = "js/" ~ script -%}
+        {%- endif -%}
+        <script src="{{ get_url(path=script, cachebust=true) | safe }}"></script>
+    {%- endfor %}
+{%- endif -%}
