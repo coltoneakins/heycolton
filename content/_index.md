@@ -1,6 +1,6 @@
 +++
 title = "Latest posts"
-description = "Hey, I'm Colton: a Chicagoland software engineer who works for Grubhub. I love to work on projects and write blog posts."
+description = "Hey, I'm Colton: a Chicagoland software engineer who works for Morningstar. I write Python for AI agents and web code."
 template = "index.html"
 
 [extra]
@@ -26,7 +26,7 @@ icon = "stackoverflow.svg"
 
 ####  Nice to meet you. 👋
 
-I am a software engineer at Grubhub. I have been programming professionally for eight years.
+I am a software engineer at [Morningstar](https://www.morningstar.com). I have been programming professionally for 10 years.
 
 [Check out my projects →](/projects)
 
