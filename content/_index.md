@@ -1,6 +1,6 @@
 +++
 title = "Latest posts"
-description = "Hey, I'm Colton: a Chicagoland software engineer who works for Morningstar. I write Python for AI agents and web code."
+description = "Hey, I'm Colton: a Chicago software engineer who works for Morningstar. I write Python for AI agents and web code."
 template = "index.html"
 
 [extra]
